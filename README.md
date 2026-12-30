@@ -25,3 +25,17 @@ I independently handled the website design, structure and styling.
 
 ## Project Status
 Demonstration uploaded. Original source code will be added when available.S.
+
+## Website Screenshots
+
+### Homepage
+![Homepage](homepage.jpg)
+
+### Homepage
+![Homepage2](homepage2.jpg)
+
+### Vehicle Listings
+![Vehicle Listings](vehicles.jpg)
+
+### About Us
+![About Us](about-us.jpg)
